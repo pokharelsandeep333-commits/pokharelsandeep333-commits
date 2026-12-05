@@ -1,20 +1,15 @@
 {
   "account": "pokharelsandeep333-commits",
-  "from": "2026-06-19",
-  "through": "2026-12-03",
+  "from": "2026-06-20",
+  "through": "2026-12-04",
   "weeks": 24,
   "calendarTimezone": "UTC",
   "source": "Anonymous public GitHub contribution calendar",
   "sourceUrls": [
-    "https://github.com/users/pokharelsandeep333-commits/contributions?from=2026-01-01&to=2026-12-03"
+    "https://github.com/users/pokharelsandeep333-commits/contributions?from=2026-01-01&to=2026-12-04"
   ],
-  "fetchedAtUtc": "2026-12-04T19:47:17.981782+00:00",
+  "fetchedAtUtc": "2026-12-05T19:23:07.419678+00:00",
   "days": [
-    {
-      "date": "2026-06-19",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2026-06-20",
       "level": 2,
@@ -847,6 +842,11 @@
     },
     {
       "date": "2026-12-03",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-04",
       "level": 0,
       "count": 0
     }
