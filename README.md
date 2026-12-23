@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.sandeeppokharel.com.np/"><img src="./assets/connect/portfolio.svg" alt="Visit my portfolio" height="32" /></a>&nbsp;
+  <a href="https://sandeeppokharel.com.np/"><img src="./assets/connect/portfolio.svg" alt="Visit my portfolio" height="32" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/sandeeppokharel333"><img src="./assets/connect/linkedin.svg" alt="Connect on LinkedIn" height="32" /></a>&nbsp;
   <a href="mailto:contact@sandeeppokharel.com.np"><img src="./assets/connect/email.svg" alt="Email Sandeep" height="32" /></a>
 </p>
@@ -160,7 +160,7 @@ I'm studying Cyber Operations at Dakota State University, with a minor in Networ
       </p>
       <p><code>React&nbsp;·&nbsp;Vite&nbsp;·&nbsp;GSAP&nbsp;·&nbsp;Gemini&nbsp;API</code></p>
       <p>
-        <a href="https://github.com/pokharelsandeep333-commits/Portfolio"><img src="./assets/project-actions/source.svg" alt="View Portfolio source" height="32" /></a>&nbsp;<a href="https://portfolio.sandeeppokharel.com.np/"><img src="./assets/project-actions/visit-site.svg" alt="Visit my portfolio" height="32" /></a>
+        <a href="https://github.com/pokharelsandeep333-commits/Portfolio"><img src="./assets/project-actions/source.svg" alt="View Portfolio source" height="32" /></a>&nbsp;<a href="https://sandeeppokharel.com.np/"><img src="./assets/project-actions/visit-site.svg" alt="Visit my portfolio" height="32" /></a>
       </p>
     </td>
   </tr>
