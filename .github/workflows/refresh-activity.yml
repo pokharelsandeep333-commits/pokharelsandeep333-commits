@@ -1,4 +1,4 @@
-name: Refresh contribution skyline
+name: Rotate profile and refresh contribution skyline
 
 on:
   schedule:
@@ -10,7 +10,7 @@ on:
       - ".github/workflows/refresh-activity.yml"
       - "scripts/update-activity-art.py"
       - "scripts/tests/**"
-      - "assets/activity/calendar.json"
+      - "assets/**"
       - "README.md"
   push:
     branches: [main]
@@ -18,6 +18,7 @@ on:
       - ".github/workflows/refresh-activity.yml"
       - "scripts/update-activity-art.py"
       - "scripts/tests/**"
+      - "assets/themes/**"
 
 permissions:
   contents: read
@@ -32,7 +33,7 @@ defaults:
 
 jobs:
   validate:
-    name: Validate contribution artwork
+    name: Validate all four profile themes
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
@@ -50,7 +51,7 @@ jobs:
         run: python -m unittest discover -s "scripts/tests" -p "test_*.py" -v
 
   refresh:
-    name: Refresh and publish skyline
+    name: Rotate theme and publish skyline
     needs: validate
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'pokharelsandeep333-commits/pokharelsandeep333-commits'
     runs-on: ubuntu-24.04
@@ -68,7 +69,8 @@ jobs:
           python-version: "3.14.9"
       - name: Regenerate and publish changed artwork
         run: |
-          through_date="$(date -u -d yesterday +%F)"
+          # Tie both the snapshot and the rotation to one Chicago calendar day.
+          through_date="$(TZ=America/Chicago date -d yesterday +%F)"
           python "scripts/update-activity-art.py" --through "$through_date"
           git add -- "README.md" "assets/activity/calendar.json" \
             "assets/activity/skyline.svg" "assets/activity/skyline-light.svg" \
@@ -80,6 +82,6 @@ jobs:
           git diff --cached --check
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh contribution skyline"
+          git commit -m "chore: rotate profile and refresh contribution skyline"
           git push origin "HEAD:main"
           printf 'Updated contribution artwork through %s (UTC).\n' "$through_date" >> "$GITHUB_STEP_SUMMARY"

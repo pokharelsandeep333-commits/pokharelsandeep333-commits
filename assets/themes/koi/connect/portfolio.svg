@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="34" viewBox="0 0 106 34" role="img">
+  <title>Portfolio</title>
+  <rect x=".5" y=".5" width="105" height="33" rx="8" fill="#ffb795" stroke="#ffb795"/>
+  <path d="M12 17h16M12 17a8 8 0 1 0 16 0 8 8 0 1 0 -16 0M20 9q-7 8 0 16q7 -8 0 -16" stroke="#132e39" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="37" y="22" fill="#132e39" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">Portfolio</text>
+</svg>
