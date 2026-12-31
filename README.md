@@ -3,44 +3,38 @@
     <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/header-mobile.svg" />
     <source media="(max-width: 600px)" srcset="./assets/header-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg" />
-    <img src="./assets/header-light.svg" alt="Sandeep Pokharel. Cyber Operations student at Dakota State University." width="100%" />
+    <img src="./assets/header-light.svg" alt="Sandeep Pokharel. Cyber Operations and IT Support at Dakota State University." width="100%" />
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://sandeeppokharel.com.np/"><img src="./assets/connect/portfolio.svg" alt="Visit my portfolio" height="32" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/sandeeppokharel333"><img src="./assets/connect/linkedin.svg" alt="Connect on LinkedIn" height="32" /></a>&nbsp;
-  <a href="mailto:contact@sandeeppokharel.com.np"><img src="./assets/connect/email.svg" alt="Email Sandeep" height="32" /></a>
-</p>
+I study **Cyber Operations** at **Dakota State University**, with a minor in Network Security Administration. On campus, I work as an IT Support Desk Technician. At home, I host my own apps and monitor my servers with Wazuh.
 
-I'm studying Cyber Operations at Dakota State University, with a minor in Network Security Administration. I work as an IT Support Desk Technician on campus. At home, I build apps on my own servers and run a Wazuh SOC to monitor them.
+<p align="left">
+  <a href="https://sandeeppokharel.com.np/"><img src="./assets/connect/portfolio.svg" alt="Visit my portfolio" height="34" /></a>
+  <a href="https://www.linkedin.com/in/sandeeppokharel333"><img src="./assets/connect/linkedin.svg" alt="Connect on LinkedIn" height="34" /></a>
+  <a href="mailto:contact@sandeeppokharel.com.np"><img src="./assets/connect/email.svg" alt="Email Sandeep" height="34" /></a>
+</p>
 
 ## Main stack
 
 ### Security & infrastructure
 
 <p>
-  <img src="./assets/stack/featured/wazuh.svg" alt="Wazuh" height="54" />
-  <img src="./assets/stack/featured/tailscale.svg" alt="Tailscale" height="54" />
-  <img src="./assets/stack/featured/amazonwebservices.svg" alt="AWS EC2" height="54" />
-  <img src="./assets/stack/featured/linux.svg" alt="Linux" height="54" />
-  <img src="./assets/stack/featured/docker.svg" alt="Docker" height="54" />
-  <img src="./assets/stack/featured/githubactions.svg" alt="GitHub Actions" height="54" />
+  <img src="./assets/stack/featured/wazuh.svg" alt="Wazuh" width="88" />&nbsp;<img src="./assets/stack/featured/tailscale.svg" alt="Tailscale" width="88" />&nbsp;<img src="./assets/stack/featured/linux.svg" alt="Linux" width="88" />
+  <img src="./assets/stack/featured/docker.svg" alt="Docker" width="88" />&nbsp;<img src="./assets/stack/featured/terraform.svg" alt="Terraform" width="88" />&nbsp;<img src="./assets/stack/featured/azure.svg" alt="Azure" width="88" />
+  <img src="./assets/stack/featured/cloudflare.svg" alt="Cloudflare" width="88" />&nbsp;<img src="./assets/stack/featured/githubactions.svg" alt="GitHub Actions" width="88" />&nbsp;<img src="./assets/stack/featured/trivy.svg" alt="Trivy" width="88" />
 </p>
 
 ### Development & data
 
 <p>
-  <img src="./assets/stack/featured/typescript.svg" alt="TypeScript" height="54" />
-  <img src="./assets/stack/featured/react.svg" alt="React" height="54" />
-  <img src="./assets/stack/featured/nextdotjs.svg" alt="Next.js" height="54" />
-  <img src="./assets/stack/featured/python.svg" alt="Python" height="54" />
-  <img src="./assets/stack/featured/postgresql.svg" alt="PostgreSQL" height="54" />
-  <img src="./assets/stack/featured/supabase.svg" alt="Supabase" height="54" />
+  <img src="./assets/stack/featured/typescript.svg" alt="TypeScript" width="88" />&nbsp;<img src="./assets/stack/featured/react.svg" alt="React" width="88" />&nbsp;<img src="./assets/stack/featured/nextdotjs.svg" alt="Next.js" width="88" />
+  <img src="./assets/stack/featured/python.svg" alt="Python" width="88" />&nbsp;<img src="./assets/stack/featured/nodejs.svg" alt="Node.js" width="88" />&nbsp;<img src="./assets/stack/featured/powershell.svg" alt="PowerShell" width="88" />
+  <img src="./assets/stack/featured/postgresql.svg" alt="PostgreSQL" width="88" />&nbsp;<img src="./assets/stack/featured/supabase.svg" alt="Supabase" width="88" />&nbsp;<img src="./assets/stack/featured/prisma.svg" alt="Prisma" width="88" />
 </p>
 
 <details>
-<summary>More technologies &amp; tools (38)</summary>
+<summary><strong>More technologies &amp; tools (40)</strong></summary>
 
 #### Security & networking
 
@@ -59,7 +53,6 @@ I'm studying Cyber Operations at Dakota State University, with a minor in Networ
 
 <p>
   <img src="./assets/stack/javascript.svg" alt="JavaScript" height="36" />
-  <img src="./assets/stack/powershell.svg" alt="PowerShell" height="36" />
   <img src="./assets/stack/c.svg" alt="C" height="36" />
   <img src="./assets/stack/cplusplus.svg" alt="C++" height="36" />
   <img src="./assets/stack/java.svg" alt="Java" height="36" />
@@ -68,7 +61,8 @@ I'm studying Cyber Operations at Dakota State University, with a minor in Networ
 #### Web & frameworks
 
 <p>
-  <img src="./assets/stack/nodejs.svg" alt="Node.js" height="36" />
+  <img src="./assets/stack/express.svg" alt="Express.js" height="36" />
+  <img src="./assets/stack/zod.svg" alt="Zod" height="36" />
   <img src="./assets/stack/tailwindcss.svg" alt="Tailwind CSS" height="36" />
   <img src="./assets/stack/vitejs.svg" alt="Vite" height="36" />
   <img src="./assets/stack/gsap.svg" alt="GSAP" height="36" />
@@ -77,9 +71,11 @@ I'm studying Cyber Operations at Dakota State University, with a minor in Networ
 #### Cloud & DevOps
 
 <p>
+  <img src="./assets/stack/amazonwebservices.svg" alt="AWS EC2" height="36" />
   <img src="./assets/stack/nginx.svg" alt="Nginx" height="36" />
-  <img src="./assets/stack/cloudflare.svg" alt="Cloudflare" height="36" />
   <img src="./assets/stack/vercel.svg" alt="Vercel" height="36" />
+  <img src="./assets/stack/checkov.svg" alt="Checkov" height="36" />
+  <img src="./assets/stack/gitleaks.svg" alt="Gitleaks" height="36" />
 </p>
 
 #### Databases & services
@@ -119,52 +115,26 @@ I'm studying Cyber Operations at Dakota State University, with a minor in Networ
 
 ## Selected projects
 
-<table>
-  <tr>
-    <td width="288" valign="top">
-      <p>
-        <a href="https://github.com/pokharelsandeep333-commits/wazuh-home-soc">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/wazuh-tile.svg" />
-            <img src="./assets/projects/wazuh-tile-light.svg" alt="Wazuh Home SOC. Private AWS log collection over Tailscale, CloudTrail detections, and Discord alerts. Built with Wazuh, Tailscale, AWS, Docker." width="260" />
-          </picture>
-        </a>
-      </p>
-      <p><code>Wazuh&nbsp;·&nbsp;Tailscale&nbsp;·&nbsp;AWS&nbsp;EC2&nbsp;·&nbsp;Docker</code></p>
-      <p>
-        <a href="https://github.com/pokharelsandeep333-commits/wazuh-home-soc"><img src="./assets/project-actions/source.svg" alt="View Wazuh Home SOC source" height="32" /></a>&nbsp;<a href="https://github.com/pokharelsandeep333-commits/wazuh-home-soc#rebuild-it-yourself"><img src="./assets/project-actions/build-guide.svg" alt="Read the Wazuh Home SOC build guide" height="32" /></a>
-      </p>
-    </td>
-    <td width="288" valign="top">
-      <p>
-        <a href="https://github.com/pokharelsandeep333-commits/ShiftSentry">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/shiftsentry-tile.svg" />
-            <img src="./assets/projects/shiftsentry-tile-light.svg" alt="ShiftSentry. Multi-job shifts, earnings, and weekly hour caps, built around my campus schedule. Built with Next.js, TypeScript, Supabase, PostgreSQL." width="260" />
-          </picture>
-        </a>
-      </p>
-      <p><code>Next.js&nbsp;·&nbsp;TypeScript&nbsp;·&nbsp;PostgreSQL</code></p>
-      <p>
-        <a href="https://github.com/pokharelsandeep333-commits/ShiftSentry"><img src="./assets/project-actions/source.svg" alt="View ShiftSentry source" height="32" /></a>&nbsp;<a href="https://sentry.sandeeppokharel.com.np/"><img src="./assets/project-actions/live-app.svg" alt="Open ShiftSentry" height="32" /></a>
-      </p>
-    </td>
-    <td width="288" valign="top">
-      <p>
-        <a href="https://github.com/pokharelsandeep333-commits/Portfolio">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/portfolio-tile.svg" />
-            <img src="./assets/projects/portfolio-tile-light.svg" alt="Portfolio. Projects and IT experience, with a Gemini assistant for questions about my work. Built with React, Vite, GSAP, Gemini." width="260" />
-          </picture>
-        </a>
-      </p>
-      <p><code>React&nbsp;·&nbsp;Vite&nbsp;·&nbsp;GSAP&nbsp;·&nbsp;Gemini&nbsp;API</code></p>
-      <p>
-        <a href="https://github.com/pokharelsandeep333-commits/Portfolio"><img src="./assets/project-actions/source.svg" alt="View Portfolio source" height="32" /></a>&nbsp;<a href="https://sandeeppokharel.com.np/"><img src="./assets/project-actions/visit-site.svg" alt="Visit my portfolio" height="32" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<p>
+  <img align="left" src="./assets/projects/cloud.svg" alt="" width="72" />
+  <strong><a href="https://github.com/pokharelsandeep333-commits/SandeepCloud-IAC">SandeepCloud-IAC</a></strong> &nbsp;·&nbsp; <a href="https://github.com/pokharelsandeep333-commits/SandeepCloud-IAC/tree/main/docs">Docs</a><br />
+  I manage my cloud in code and automate encrypted backups.<br />
+  <sub>Terraform · Docker Compose · Checkov · Trivy</sub>
+</p>
+
+<p>
+  <img align="left" src="./assets/projects/schedule.svg" alt="" width="72" />
+  <strong><a href="https://github.com/pokharelsandeep333-commits/ShiftSentry">ShiftSentry</a></strong> &nbsp;·&nbsp; <a href="https://sentry.sandeeppokharel.com.np/">Live app</a><br />
+  I track pay and weekly hour limits across campus jobs.<br />
+  <sub>Next.js · TypeScript · Supabase · PostgreSQL</sub>
+</p>
+
+<p>
+  <img align="left" src="./assets/projects/site.svg" alt="" width="72" />
+  <strong><a href="https://github.com/pokharelsandeep333-commits/Portfolio">Portfolio</a></strong> &nbsp;·&nbsp; <a href="https://sandeeppokharel.com.np/">Visit site</a><br />
+  Ask my Gemini assistant about my projects and IT work.<br />
+  <sub>React · Vite · GSAP · Gemini API</sub>
+</p>
 
 ## Contribution skyline
 
@@ -174,7 +144,7 @@ I'm studying Cyber Operations at Dakota State University, with a minor in Networ
       <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/activity/skyline-mobile.svg" />
       <source media="(max-width: 600px)" srcset="./assets/activity/skyline-mobile-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/skyline.svg" />
-      <img src="./assets/activity/skyline-light.svg" alt="A skyline drawn from my public GitHub contribution calendar. Each building represents one day; its height shows that day's contribution count." width="100%" />
+      <img src="./assets/activity/skyline-light.svg" alt="A skyline drawn from my public GitHub contribution calendar. Each building represents one active day. Its height shows that day's contribution count." width="100%" />
     </picture>
   </a>
 </p>

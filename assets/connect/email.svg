@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="125" height="38" viewBox="0 0 125 38" role="img" aria-labelledby="title">
-<title id="title">Email me</title><rect x=".5" y=".5" width="124" height="37" rx="6" fill="#001a3d" stroke="#3B5578" />
-<g fill="none" stroke="#e8edf5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="12" width="20" height="14" rx="2" /><path d="m12 13 9 7 9-7" /></g>
-<text x="41" y="24" fill="#e8edf5" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Email me</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="34" viewBox="0 0 86 34" role="img">
+  <title>Email</title>
+  <rect x=".5" y=".5" width="85" height="33" rx="7" fill="#18273b" stroke="#435169"/>
+  <path d="M10 12q0 -2 2 -2h15q2 0 2 2v10q0 2 -2 2H12q-2 0 -2 -2zM11 12l8.5 6.5 8.5 -6.5" stroke="#f4f6fa" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="37" y="22" fill="#f4f6fa" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">Email</text>
+</svg>

@@ -63,5 +63,13 @@ Wazuh, Nmap, Cowrie, Open WebUI, Hermes Agent, and Google Stitch use text monogr
 | Google Stitch | Original text monogram |
 | Raspberry Pi | https://github.com/devicons/devicon/blob/4fbcc685c9a85434bc01b1c236c9076f54806236/icons/raspberrypi/raspberrypi-original.svg |
 | Proxmox | https://github.com/simple-icons/simple-icons/blob/90646e4bf7f3b89df6c37e65baf3e7bc759a517c/icons/proxmox.svg |
+| Terraform | https://github.com/devicons/devicon/blob/4fbcc685c9a85434bc01b1c236c9076f54806236/icons/terraform/terraform-original.svg |
+| Azure | https://github.com/devicons/devicon/blob/4fbcc685c9a85434bc01b1c236c9076f54806236/icons/azure/azure-original.svg |
+| Trivy | https://github.com/simple-icons/simple-icons/blob/90646e4bf7f3b89df6c37e65baf3e7bc759a517c/icons/trivy.svg |
+| Prisma | https://github.com/simple-icons/simple-icons/blob/90646e4bf7f3b89df6c37e65baf3e7bc759a517c/icons/prisma.svg |
+| Checkov | Original shield and check symbol |
+| Gitleaks | Original branch and lock symbol |
+| Express.js | https://github.com/simple-icons/simple-icons/blob/90646e4bf7f3b89df6c37e65baf3e7bc759a517c/icons/express.svg |
+| Zod | https://github.com/simple-icons/simple-icons/blob/90646e4bf7f3b89df6c37e65baf3e7bc759a517c/icons/zod.svg |
 
 Main-stack badges live in the featured/ folder; the remaining tool badges live directly in this folder. Both use the sources listed above. The larger layout distinguishes the main stack; it does not represent a proficiency score.

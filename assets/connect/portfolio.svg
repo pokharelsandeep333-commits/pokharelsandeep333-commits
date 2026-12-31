@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="38" viewBox="0 0 128 38" role="img" aria-labelledby="title">
-<title id="title">Portfolio</title><rect x=".5" y=".5" width="127" height="37" rx="6" fill="#FFC72C" stroke="#FFC72C" />
-<g fill="none" stroke="#001a3d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="11" width="16" height="14" rx="2" /><path d="M12 15h16m-11 6 2-2-2-2m5 4h3" /></g>
-<text x="41" y="24" fill="#001a3d" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Portfolio</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="34" viewBox="0 0 106 34" role="img">
+  <title>Portfolio</title>
+  <rect x=".5" y=".5" width="105" height="33" rx="7" fill="#ffbd84" stroke="#ffbd84"/>
+  <path d="M12 17h16M12 17a8 8 0 1 0 16 0 8 8 0 1 0 -16 0M20 9q-7 8 0 16q7 -8 0 -16" stroke="#122137" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="37" y="22" fill="#122137" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">Portfolio</text>
+</svg>
