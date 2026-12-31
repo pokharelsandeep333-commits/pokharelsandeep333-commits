@@ -165,7 +165,7 @@ class RotationTests(unittest.TestCase):
                                  art.themed_readme(source, "mountain"))
                 featured, tools = current.split("<details>")
                 groups = featured.split("### ")[1:]
-                self.assertEqual([group.count("stack/featured/") for group in groups], [9, 9])
+                self.assertEqual([group.count("stack/compact/") for group in groups], [9, 9])
                 self.assertIn("More technologies &amp; tools (40)", tools)
                 self.assertEqual(tools.count("stack/"), 40)
                 names = re.findall(r'stack/[^"]+" alt="([^"]+)"', current)
@@ -175,6 +175,13 @@ class RotationTests(unittest.TestCase):
                 self.assertEqual(len(paths), 72)
                 for path in paths:
                     svg = ET.parse(art.ROOT / path)
+                    if "/stack/compact/" in path:
+                        badge = svg.getroot()
+                        self.assertEqual(badge.get("viewBox"), "0 0 88 30", path)
+                        self.assertEqual((badge.get("width"), badge.get("height")), ("88", "30"), path)
+                        title = badge.find("{*}title").text
+                        self.assertEqual(badge.findall("{*}text")[-1].text, title, path)
+                        self.assertIn(f'src="./{path}" alt="{title}" width="88"', current)
                     if path.endswith("/header.svg"):
                         headers.add(ET.tostring(svg.getroot()))
         self.assertEqual(len(headers), 4)

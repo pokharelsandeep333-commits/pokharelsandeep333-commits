@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="30" viewBox="0 0 88 30" role="img" aria-labelledby="title">
+  <title id="title">Wazuh</title>
+  <rect x=".5" y=".5" width="87" height="27" rx="2" fill="#172728" stroke="#38504a"/>
+  <text x="16" y="19" fill="#48A9F8" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">W</text>
+  <text x="37" y="17.8" fill="#e6edf6" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600">Wazuh</text>
+</svg>

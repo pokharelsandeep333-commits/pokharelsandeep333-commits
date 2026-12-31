@@ -20,17 +20,17 @@ I study **Cyber Operations** at **Dakota State University**, with a minor in Net
 ### Security & infrastructure
 
 <p>
-  <img src="./assets/stack/featured/wazuh.svg" alt="Wazuh" width="88" />&nbsp;<img src="./assets/stack/featured/tailscale.svg" alt="Tailscale" width="88" />&nbsp;<img src="./assets/stack/featured/linux.svg" alt="Linux" width="88" />
-  <img src="./assets/stack/featured/docker.svg" alt="Docker" width="88" />&nbsp;<img src="./assets/stack/featured/terraform.svg" alt="Terraform" width="88" />&nbsp;<img src="./assets/stack/featured/azure.svg" alt="Azure" width="88" />
-  <img src="./assets/stack/featured/cloudflare.svg" alt="Cloudflare" width="88" />&nbsp;<img src="./assets/stack/featured/githubactions.svg" alt="GitHub Actions" width="88" />&nbsp;<img src="./assets/stack/featured/trivy.svg" alt="Trivy" width="88" />
+  <img src="./assets/stack/compact/wazuh.svg" alt="Wazuh" width="88" />&nbsp;<img src="./assets/stack/compact/tailscale.svg" alt="Tailscale" width="88" />&nbsp;<img src="./assets/stack/compact/linux.svg" alt="Linux" width="88" />
+  <img src="./assets/stack/compact/docker.svg" alt="Docker" width="88" />&nbsp;<img src="./assets/stack/compact/terraform.svg" alt="Terraform" width="88" />&nbsp;<img src="./assets/stack/compact/azure.svg" alt="Azure" width="88" />
+  <img src="./assets/stack/compact/cloudflare.svg" alt="Cloudflare" width="88" />&nbsp;<img src="./assets/stack/compact/githubactions.svg" alt="GitHub Actions" width="88" />&nbsp;<img src="./assets/stack/compact/trivy.svg" alt="Trivy" width="88" />
 </p>
 
 ### Development & data
 
 <p>
-  <img src="./assets/stack/featured/typescript.svg" alt="TypeScript" width="88" />&nbsp;<img src="./assets/stack/featured/react.svg" alt="React" width="88" />&nbsp;<img src="./assets/stack/featured/nextdotjs.svg" alt="Next.js" width="88" />
-  <img src="./assets/stack/featured/python.svg" alt="Python" width="88" />&nbsp;<img src="./assets/stack/featured/nodejs.svg" alt="Node.js" width="88" />&nbsp;<img src="./assets/stack/featured/powershell.svg" alt="PowerShell" width="88" />
-  <img src="./assets/stack/featured/postgresql.svg" alt="PostgreSQL" width="88" />&nbsp;<img src="./assets/stack/featured/supabase.svg" alt="Supabase" width="88" />&nbsp;<img src="./assets/stack/featured/prisma.svg" alt="Prisma" width="88" />
+  <img src="./assets/stack/compact/typescript.svg" alt="TypeScript" width="88" />&nbsp;<img src="./assets/stack/compact/react.svg" alt="React" width="88" />&nbsp;<img src="./assets/stack/compact/nextdotjs.svg" alt="Next.js" width="88" />
+  <img src="./assets/stack/compact/python.svg" alt="Python" width="88" />&nbsp;<img src="./assets/stack/compact/nodejs.svg" alt="Node.js" width="88" />&nbsp;<img src="./assets/stack/compact/powershell.svg" alt="PowerShell" width="88" />
+  <img src="./assets/stack/compact/postgresql.svg" alt="PostgreSQL" width="88" />&nbsp;<img src="./assets/stack/compact/supabase.svg" alt="Supabase" width="88" />&nbsp;<img src="./assets/stack/compact/prisma.svg" alt="Prisma" width="88" />
 </p>
 
 <details>
