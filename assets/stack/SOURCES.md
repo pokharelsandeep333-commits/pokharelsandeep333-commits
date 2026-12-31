@@ -72,4 +72,4 @@ Wazuh, Nmap, Cowrie, Open WebUI, Hermes Agent, and Google Stitch use text monogr
 | Express.js | https://github.com/simple-icons/simple-icons/blob/90646e4bf7f3b89df6c37e65baf3e7bc759a517c/icons/express.svg |
 | Zod | https://github.com/simple-icons/simple-icons/blob/90646e4bf7f3b89df6c37e65baf3e7bc759a517c/icons/zod.svg |
 
-Main-stack badges live in the featured/ folder; the remaining tool badges live directly in this folder. Both use the sources listed above. The larger layout distinguishes the main stack; it does not represent a proficiency score.
+Main-stack badges live in the compact/ folder. Each uses an 88 by 30 pixel canvas with the icon beside the label. The remaining tool badges live directly in this folder. All theme variants use the sources listed above.

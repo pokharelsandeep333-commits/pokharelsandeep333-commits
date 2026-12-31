@@ -42,7 +42,7 @@ def themed_readme(content: str, theme: str) -> str:
 
     return re.sub(
         r'(?P<attr>src|srcset)="\./assets/(?:themes/[a-z]+/)?'
-        r'(?P<asset>(?:header[\w-]*|(?:connect|projects|stack)/(?:featured/)?[\w-]+)\.svg)"',
+        r'(?P<asset>(?:header[\w-]*|(?:connect|projects|stack)/(?:compact/)?[\w-]+)\.svg)"',
         change_path, content,
     )
 
